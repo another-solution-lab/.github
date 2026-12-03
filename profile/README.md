@@ -1,15 +1,26 @@
 # 另一种解 Lab · Another Solution Lab
 
-> **Autonomous Agents, Open Tools & Engineering Experiments.**  
-> 一个去公司化、去职级化的开放工程实验室——用代码和 Agent 探索问题与工具的“另一种解法”。
+> **Dismantle mechanical drudgery. Return humans to Spark.**  
+> **解构机械消耗，让人类回归灵感（Spark）。**
+>
+> 面对人肉内耗与概念玩具，我们相信总有「另一种解法」——一个去公司化、去职级化的开放工程实验室，把机械执行交给智能体，把时间还给思考与创造。
 
 ---
 
 ## Focus Areas · 实验方向
 
-- **Autonomous Agents** — 多智能体协作框架、工作流编排与自动化实验
-- **Skills & MCP Tooling** — 可复用的 Agent Skills、MCP 工具链与效率基建
-- **Engineering Prototypes** — 极客小工具、脱敏开源组件与快速验证 Demo
+- **Autonomous Agents（自主智能体）** — 探索多 Agent 协作、工作流编排与一人也能运转的智能组织形态，把重复执行从人手里接走。
+- **Skills & MCP Tooling（实用工具链）** — 不做华而不实的演示玩具，沉淀可复用的 Agent Skills、MCP 工具与能验证结果闭环的工程组件。
+- **Spark Prototypes（灵感实验）** — 围绕手边真实问题快速试错，做轻巧、顺手、拿来就能用的开源小工具与实验原型。
+
+---
+
+## Principles · 我们的准则
+
+- **务实求真，不造玩具** — 能跑通真实闭环、解决实际问题，比炫技演示更重要。
+- **敬畏规律，守慢出快** — 抓牢底层本质与长期体验，再用敏捷工具快速落地。
+- **跨界碰撞，结果验收** — 鼓励多视角与多 Agent 充分辩证，以客观效果作为唯一验收标准。
+- **临在当下，拒绝内耗** — 把繁琐和摩擦交给代码，让人保持松弛，专注灵感（Spark）与创造。
 
 ---
 
