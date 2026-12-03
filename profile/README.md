@@ -18,8 +18,8 @@
 | Creator | GitHub | Focus |
 | :--- | :--- | :--- |
 | **Gary** | [@hjr1391](https://github.com/hjr1391) | Product & Agent Architecture |
-| **Ethan (谢博)** | [@XieShaocong33Ethan](https://github.com/XieShaocong33Ethan) | Engineering & Data Infrastructure |
-| **Huazai (华仔)** | [@HectorZhangZzz](https://github.com/HectorZhangZzz) | Systems & Geek Tooling |
+| **Ethan** | [@ethan33a](https://github.com/ethan33a) | Engineering & Data Infrastructure |
+| **Hector** | [@HectorZhangZzz](https://github.com/HectorZhangZzz) | Systems & Geek Tooling |
 
 ---
 
