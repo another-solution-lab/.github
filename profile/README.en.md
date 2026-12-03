@@ -2,6 +2,14 @@
   <a href="https://github.com/another-solution-lab">简体中文</a> · <strong>English</strong>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/another-solution-lab/design-system/main/assets/logos/lab-lockup-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/another-solution-lab/design-system/main/assets/logos/lab-lockup-light.png" />
+    <img src="https://raw.githubusercontent.com/another-solution-lab/design-system/main/assets/logos/lab-lockup-light.png" alt="Another Solution Lab" width="440" />
+  </picture>
+</p>
+
 # Another Solution Lab
 
 **There is never only one solution.**
@@ -55,6 +63,15 @@ We want more people to have the power to create, the freedom to explore, and the
 | **Gary** | [@hjr1391](https://github.com/hjr1391) | Product & Agent Architecture |
 | **Ethan** | [@ethan33a](https://github.com/ethan33a) | Engineering & Data Infrastructure |
 | **Hector** | [@HectorZhangZzz](https://github.com/HectorZhangZzz) | Systems & Geek Tooling |
+
+---
+
+## Design System & Brand
+
+All open-source repositories, Agent Skills, plugins, and experimental web tools under this organization share our unified **Swiss Lab Paper × International Klein Blue (`#FAFAF8` / `#002FA7` / `#67E8F9`, with `#0B0F19` Dark Terminal mode)** design system:
+
+- **Single Source of Truth**: [another-solution-lab/design-system](https://github.com/another-solution-lab/design-system) (CSS / Tailwind / JSON tokens, family iconography rules, web tool UI starter & installable AI Agent Skill)
+- **Interactive Brand & UI Manual**: [another-solution-lab.github.io/design-system](https://another-solution-lab.github.io/design-system/)
 
 ---
 

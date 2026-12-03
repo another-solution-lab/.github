@@ -2,6 +2,14 @@
   <strong>简体中文</strong> · <a href="https://github.com/another-solution-lab/.github/blob/main/profile/README.en.md">English</a>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/another-solution-lab/design-system/main/assets/logos/lab-lockup-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/another-solution-lab/design-system/main/assets/logos/lab-lockup-light.png" />
+    <img src="https://raw.githubusercontent.com/another-solution-lab/design-system/main/assets/logos/lab-lockup-light.png" alt="另一种解 Lab · Another Solution Lab" width="440" />
+  </picture>
+</p>
+
 # 另一种解 Lab
 
 **世界不只有一种解法。**
@@ -55,6 +63,15 @@
 | **Gary** | [@hjr1391](https://github.com/hjr1391) | Product & Agent Architecture |
 | **Ethan** | [@ethan33a](https://github.com/ethan33a) | Engineering & Data Infrastructure |
 | **Hector** | [@HectorZhangZzz](https://github.com/HectorZhangZzz) | Systems & Geek Tooling |
+
+---
+
+## 设计系统与视觉规范
+
+组织旗下全部开源仓库、Agent 插件与实验性 Web 工具遵循统一的 **瑞士实验手稿 × 国际克莱因蓝（`#FAFAF8` / `#002FA7` / `#67E8F9`，含暗黑终端 `#0B0F19`）** 视觉与 UI 体系，后续新项目可直接复用：
+
+- **官方设计系统仓库**：[another-solution-lab/design-system](https://github.com/another-solution-lab/design-system)（含 CSS / Tailwind / JSON Tokens、子项目蓝章图标规范、单页 Web 工具参考样板与开源 AI Agent Skill）
+- **在线交互式品牌与 UI 手册**：[another-solution-lab.github.io/design-system](https://another-solution-lab.github.io/design-system/)
 
 ---
 
