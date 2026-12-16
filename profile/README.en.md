@@ -62,7 +62,7 @@ We want more people to have the power to create, the freedom to explore, and the
 | :--- | :--- | :--- |
 | **Gary** | [@hjr1391](https://github.com/hjr1391) | Product & Agent Architecture |
 | **Ethan** | [@ethan33a](https://github.com/ethan33a) | Engineering & Data Infrastructure |
-| **Hector** | [@HectorZhangZzz](https://github.com/HectorZhangZzz) | Systems & Geek Tooling |
+| **Hector** | [@hectorzqh](https://github.com/hectorzqh) | Systems & Geek Tooling |
 
 ---
 
