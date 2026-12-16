@@ -63,6 +63,7 @@
 | **Gary** | [@hjr1391](https://github.com/hjr1391) | Product & Agent Architecture |
 | **Ethan** | [@ethan33a](https://github.com/ethan33a) | Engineering & Data Infrastructure |
 | **Hector** | [@hectorzqh](https://github.com/hectorzqh) | Systems & Geek Tooling |
+| **Turbo Yuan** | [@yuanimperialhal](https://github.com/yuanimperialhal) | Engineering & Embedded AI |
 
 ---
 
